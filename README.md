@@ -19,9 +19,9 @@ Offline API mock server and deterministic LLM/REST network twin for AI agents â€
 
 </div>
 
-- **Canonical URL**: [https://agent-mock-twin.nullai.tech/](https://agent-mock-twin.nullai.tech/)
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/agent-mock-twin](https://zoth.nullai.tech/tools/agent-mock-twin)
-- **Repository**: [https://github.com/1nc0gn30/agent-mock-twin](https://github.com/1nc0gn30/agent-mock-twin)
+- **Canonical URL**: [https://zoth.tech/tools/agent-mock-twin](https://zoth.tech/tools/agent-mock-twin)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/agent-mock-twin](https://zoth.tech/tools/agent-mock-twin)
+- **Repository**: [https://github.com/NullAITech/agent-mock-twin](https://github.com/NullAITech/agent-mock-twin)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8097`
 
 ---
@@ -29,7 +29,7 @@ Offline API mock server and deterministic LLM/REST network twin for AI agents â€
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/agent-mock-twin.git
+git clone https://github.com/NullAITech/agent-mock-twin.git
 cd agent-mock-twin
 
 # Start the offline mock twin and web dashboard on 127.0.0.1:8097
@@ -116,7 +116,7 @@ agent-mock-twin mcp --port 8097
 
 ### REST API Reference
 
-Control-plane routes enforce loopback `Host` validation and strict local `Origin` CSRF checks (`127.0.0.1`, `localhost`, `[::1]`, `https://zoth.nullai.tech`, or non-browser CLI/SDK clients). Unknown `/api/*` paths return JSON `404` without polluting `mock_hits`.
+Control-plane routes enforce loopback `Host` validation and strict local `Origin` CSRF checks (`127.0.0.1`, `localhost`, `[::1]`, `https://zoth.tech`, or non-browser CLI/SDK clients). Unknown `/api/*` paths return JSON `404` without polluting `mock_hits`.
 
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
